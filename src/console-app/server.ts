@@ -41,7 +41,7 @@ async function main() {
     //     stream: true,
     // });
 
-    const model = ollama("gpt-oss:120b");
+    const model = ollama("deepseek-v3.2");
 
     const result1 = await streamText({
         model: model,
