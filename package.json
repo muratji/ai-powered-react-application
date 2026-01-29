@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^1.0.11",
-    "ai": "^4.0.22",
+    "ai": "^4.3.19",
     "dompurify": "^3.2.3",
     "dotenv": "^16.4.7",
     "marked": "^15.0.4",

@@ -3,10 +3,12 @@
 import { useRef, useEffect } from 'react';
 import { marked } from 'marked';
 import DOMPurify from 'dompurify';
-import { useChat } from './use-chat';
+import { useChat } from '@ai-sdk/react';
 
 export default function Page() {
-    const { messages, input, setInput, append } = useChat();
+    const { messages, input, setInput, append } = useChat(
+        {api: '/api/chat', maxSteps: 5}
+    );
     const inputRef = useRef<HTMLInputElement>(null);
     const mainRef = useRef<HTMLElement>(null);
 
@@ -23,7 +25,7 @@ export default function Page() {
     return (
         <div className="flex flex-col h-screen bg-gray-100">
             <header className="p-4 bg-blue-600 text-white font-bold text-xl flex items-center justify-center">
-                General Purpose Chatbot
+                Currency Exchange Chatbot
             </header>
 
             <main ref={mainRef} className="flex-1 overflow-y-auto p-4 space-y-4">
